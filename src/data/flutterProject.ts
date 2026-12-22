@@ -15,6 +15,22 @@ Start the app on Chrome with \`flutter run -d chrome\` (or omit \`-d chrome\` fo
 All 5 sample messages and English/Telugu translations work completely offline with no API keys.`,
   },
   {
+    path: '.gitignore',
+    label: '.gitignore',
+    description: 'Excludes build folders and local caches from GitHub commits.',
+    content: `build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.iml
+.idea/
+.vscode/
+.DS_Store`,
+  },
+  {
     path: 'pubspec.yaml',
     label: 'pubspec.yaml',
     description: 'Minimal Flutter configuration using only the core Material SDK.',

@@ -118,7 +118,7 @@ export function ChatSidebar({
           className="w-full min-h-[44px] px-4 rounded-xl inline-flex items-center justify-center gap-2 text-sm font-semibold text-[#111827] dark:text-[#EEF2F6] bg-[#F4F5F7] dark:bg-[#1A232E] hover:bg-[#E9ECEF] dark:hover:bg-[#232F3E] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6B5E] dark:focus-visible:outline-[#66D4C2]"
         >
           <Code2 className="h-[18px] w-[18px]" strokeWidth={1.8} />
-          <span>Flutter source & README</span>
+          <span>Flutter source & ZIP</span>
         </button>
       </div>
     </aside>

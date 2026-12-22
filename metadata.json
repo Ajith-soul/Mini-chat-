@@ -1,0 +1,6 @@
+{
+  "name": "Mini Chat",
+  "description": "One-screen English and Telugu chat app with offline message translation, timestamps, dark theme, and matching modular Flutter source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
